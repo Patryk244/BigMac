@@ -1,0 +1,2 @@
+rootProject.name = 'BigMac'
+include 'bulider-bigmac'
